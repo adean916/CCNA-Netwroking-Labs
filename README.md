@@ -1,4 +1,4 @@
-# CCNA-Netwroking-Labs
+# CCNA-Networking-Labs
 # Lab 01 – Basic Enterprise Network
 
 ## Project Overview
